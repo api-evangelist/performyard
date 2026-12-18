@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Performyard is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/performyard
+Performyard provides an AI‑powered performance management platform for HR leaders, enabling continuous feedback, goal tracking, competency management, and employee engagement across SaaS and service‑based companies. The solution supports project‑based reviews, OKR tracking, 360‑degree feedback, and integrates with tools like Slack and Microsoft Teams to help organizations build high‑performance cultures.
+
+**Areas:** HR · PerformanceManagement · AI · SaaS · EmployeeEngagement · Company
+
+## Performyard on APIs.io
+
+Everything profiled for Performyard is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/performyard/](https://apis.io/providers/performyard/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [PerformYard API](https://apis.io/apis/performyard/performyard-api/) — PerformYard provides a developer API documented on their website, covering integrations, performance reviews, goal management, and employee engagement features.
+- [Performyard Auth API](https://apis.io/apis/performyard/performyard-auth-api/) — The Auth API from Performyard, for auth.
+- [Performyard Companies API](https://apis.io/apis/performyard/performyard-companies-api/) — The Companies API from Performyard, for companies.
+- [Performyard Compensation API](https://apis.io/apis/performyard/performyard-compensation-api/) — The Compensation API from Performyard, for compensation.
+- [Performyard Employees API](https://apis.io/apis/performyard/performyard-employees-api/) — The Employees API from Performyard, for employees.
+- [Performyard Goals API](https://apis.io/apis/performyard/performyard-goals-api/) — The Goals API from Performyard, for goals.
+- [Performyard Health API](https://apis.io/apis/performyard/performyard-health-api/) — The Health API from Performyard, for health.
+- [Performyard Reporting API](https://apis.io/apis/performyard/performyard-reporting-api/) — The Reporting API from Performyard, for reporting.
+- [Performyard Review Cycles API](https://apis.io/apis/performyard/performyard-review-cycles-api/) — The Review Cycles API from Performyard, for review cycles.
+- [Performyard Review Templates API](https://apis.io/apis/performyard/performyard-review-templates-api/) — The Review Templates API from Performyard, for review templates.
+- [Performyard Reviews API](https://apis.io/apis/performyard/performyard-reviews-api/) — The Reviews API from Performyard, for reviews.
+- [Performyard Roles API](https://apis.io/apis/performyard/performyard-roles-api/) — The Roles API from Performyard, for roles.
+- [Performyard Swagger API](https://apis.io/apis/performyard/performyard-swagger-api/) — The Swagger API from Performyard, for swagger.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Performyard Agentic Access](https://apis.io/agentic-access/performyard/performyard-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Performyard API Rules](https://apis.io/rules/performyard/performyard-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Performyard Authentication](https://apis.io/security/performyard/performyard-authentication/)
+- [Performyard Domain Security](https://apis.io/security/performyard/performyard-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Performyard Plans Pricing](https://apis.io/plans/performyard/performyard-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.performyard.com)
+- [Documentation](https://docs.performyard.com/)
+- [Getting started](https://docs.performyard.com/docs/getting-started)
+- [API reference](https://docs.performyard.com/reference)
+- [Pricing](https://www.performyard.com/pricing)
+- [Support](https://support.performyard.com/)
+- [Security](https://www.performyard.com/security)
+- [Privacy policy](https://www.performyard.com/privacy)
+- [Status](https://status.performyard.com/)
+
+## API Evangelist rating
+
+**Kin Score 48.2** — developing · rubric 0.30.0 · scored 2026-12-18
+
+| Facet | Score |
+|---|---|
+| Discoverability | 60.7 |
+| Contract quality | 45.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 43.0 |
+
+**Agent readiness 30.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 19.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/performyard/](https://apis.io/providers/performyard/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Performyard: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/performyard/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
